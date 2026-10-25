@@ -1,0 +1,1 @@
+Guide maintenu par [ussmarines](https://github.com/ussmarines). Les captures du catalogue utilisent uniquement des données fictives. [Sources et limites](https://github.com/ussmarines/Sibylla-Discord-Theme/wiki/Installation#compatibilit%C3%A9-et-sources).
