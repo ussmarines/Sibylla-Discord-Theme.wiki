@@ -61,7 +61,12 @@ Sur [la page officielle Vencord](https://vencord.dev/download/), choisissez **Ma
 
 1. Fermez Discord, puis ouvrez l’application **Terminal** de votre distribution.
 2. Ouvrez aussi [la page officielle Vencord, onglet Linux](https://vencord.dev/download/). Elle fournit la commande d’installation actuelle.
-3. Copiez cette commande depuis le site officiel, collez-la dans le terminal et appuyez sur **Entrée**. Ne recopiez pas une commande fournie par un message Discord ou un site inconnu.
+3. Copiez la commande officielle ci-dessous, collez-la dans le terminal (souvent Ctrl+Maj+V sous Linux), puis appuyez sur **Entrée**. Vous pouvez vérifier qu’elle correspond à la page Vencord avant de la lancer.
+
+```sh
+sh -c "$(curl -sS https://vencord.dev/install.sh)"
+```
+
 4. Suivez le menu de l’installateur, sélectionnez votre Discord et son action d’installation.
 5. Rouvrez Discord et vérifiez la présence de **Vencord** dans ses paramètres.
 
